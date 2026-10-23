@@ -1,4 +1,4 @@
-<h1>👋 Quentin PICOT </h1>
+<h1> Quentin PICOT </h1>
 <p>🎓 French student in networks and telecommunication</p>
 <p>🛡️ specialize in cyber</p>
 <p>📚 You can find my projects here</p>
